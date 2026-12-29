@@ -1,0 +1,18 @@
+.container {
+  width: 100vw;
+  height: 100vh;
+  background-color: #E0E5DA;
+  .center-container-wrapper {
+    width: 100%;
+    height: 100%;
+  }
+  .center-container {
+    top: 45%;
+    transform: translateY(-50%);
+  }
+}
+
+.cursor-container {
+  cursor: pointer;
+}
+

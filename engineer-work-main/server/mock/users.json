@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "adam",
+        "password": "adam",
+        "role": "ADMIN",
+        "token": "",
+        "currentPoints": 0,
+        "alreadyAsked": []
+    },
+    {
+        "id": 2,
+        "name": "user",
+        "password": "user",
+        "role": "USER",
+        "token": "",
+        "currentPoints": 0,
+        "alreadyAsked": []
+    }
+]

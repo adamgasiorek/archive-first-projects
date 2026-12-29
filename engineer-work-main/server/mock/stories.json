@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Adam Gasiorek",
+        "isHuman": true,
+        "questions": [
+            {
+                "question": "Are you robot Adam?",
+                "answer": "No way, why you think like that?"
+            },
+            {
+                "question": "Are you robot Adam2?",
+                "answer": "No way, why you think like that?"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Adam Nowak",
+        "isHuman": true,
+        "questions": [
+            {
+                "question": "Are you robot Nowak?",
+                "answer": "No way, why you think like that?"
+            },
+            {
+                "question": "Are you robot Nowak2?",
+                "answer": "No way, why you think like that?"
+            }
+        ]
+    }
+]
